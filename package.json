@@ -18,7 +18,7 @@
   "homepage": "https://meshworq.com/blog/risk-scoring-ai-decisions",
   "repository": { "type": "git", "url": "git+https://github.com/jpiaggio/agent-risk-score.git" },
   "bugs": { "url": "https://github.com/jpiaggio/agent-risk-score/issues" },
-  "author": "Meshworq (https://meshworq.com)",
+  "author": "Juan (https://github.com/jpiaggio)",
   "license": "MIT",
   "engines": { "node": ">=18" },
   "devDependencies": { "typescript": "^5.9.0" }
