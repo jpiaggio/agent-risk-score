@@ -1,0 +1,25 @@
+{
+  "name": "agent-risk-score",
+  "version": "0.1.0",
+  "description": "Transparent risk scores for AI agent actions: decide which ones a human should review.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "src"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": ["ai-agents", "human-in-the-loop", "risk-scoring", "approval", "mcp", "llm", "agent-governance", "guardrails"],
+  "homepage": "https://meshworq.com/blog/risk-scoring-ai-decisions",
+  "repository": { "type": "git", "url": "git+https://github.com/jpiaggio/agent-risk-score.git" },
+  "bugs": { "url": "https://github.com/jpiaggio/agent-risk-score/issues" },
+  "author": "Meshworq (https://meshworq.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.9.0" }
+}
